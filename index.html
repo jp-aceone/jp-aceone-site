@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACE ONE技研｜熊本のパソコンサポート・アプリ開発</title>
+<meta name="description" content="ACE ONE技研（エースワンギケン）は、熊本県のパソコンサポート、Excelマクロ・アプリ開発、介護関連サービス、農作物の栽培・販売を行う個人事業です。">
+<link rel="icon" href="img/kamon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:title" content="ACE ONE技研">
+<meta property="og:description" content="熊本のパソコンサポート・アプリ開発">
+<meta property="og:image" content="https://jp-aceone.com/img/kamon-512.png">
+<meta property="og:url" content="https://jp-aceone.com/">
+<meta property="og:type" content="website">
+<style>
+:root{--ink:#231815;--navy:#1C4A7A;--line:#d9dde3;--soft:#f4f6f9;--sub:#5a5f66}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;color:var(--ink);background:#fff;line-height:1.8}
+a{color:var(--navy)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);z-index:10}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;font-size:1.15em;white-space:nowrap}
+.brand img{width:34px;height:34px}
+nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-size:.95em}
+nav a:hover{color:var(--navy)}
+.hero{text-align:center;padding:64px 0 56px;border-bottom:1px solid var(--line)}
+.hero img{width:120px;height:120px}
+.hero h1{font-size:1.9em;margin:18px 0 6px;letter-spacing:.04em}
+.hero .yomi{color:var(--sub);font-size:.9em;margin:0}
+.hero .lead{font-size:1.15em;margin:18px 0 0}
+.nb{display:inline-block}
+.tel{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:12px 26px;border:2px solid var(--navy);border-radius:10px;color:var(--navy);font-weight:700;font-size:1.5em;text-decoration:none;letter-spacing:.03em}
+.tel small{font-size:.5em;font-weight:400;color:var(--sub)}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+section h2{font-size:1.4em;margin:0 0 24px;padding-left:12px;border-left:5px solid var(--navy);line-height:1.4}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff}
+.card h3{margin:0 0 6px;font-size:1.08em;color:var(--navy)}
+.card p{margin:0;font-size:.95em;color:var(--sub)}
+.app{display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap}
+.app .icon{width:72px;height:72px;border-radius:16px;flex:none;display:block}
+.app .body{flex:1;min-width:240px}
+.app h3{margin:0;font-size:1.25em}
+.app p{margin:6px 0}
+.badge{display:inline-block;font-size:.8em;padding:2px 10px;border-radius:999px;background:var(--soft);color:var(--navy);border:1px solid var(--line);margin-left:6px;vertical-align:2px}
+table.info{border-collapse:collapse;width:100%}
+table.info th,table.info td{border-bottom:1px solid var(--line);padding:12px 8px;text-align:left;vertical-align:top}
+table.info th{width:9em;color:var(--sub);font-weight:400;white-space:nowrap}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.contact .card a{font-size:1.25em;font-weight:700;text-decoration:none;word-break:break-all}
+footer{padding:28px 0 40px;text-align:center;color:var(--sub);font-size:.85em}
+footer a{color:var(--sub)}
+@media (max-width:640px){
+ nav{display:none}
+ .hero{padding:44px 0 40px}
+ .hero h1{font-size:1.6em}
+ .tel{font-size:1.3em;padding:10px 18px}
+ section{padding:40px 0}
+ table.info th{width:6.5em}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="brand" href="#top"><img src="img/kamon.svg" alt="">ACE ONE技研</a>
+  <nav><a href="#service">事業内容</a><a href="#app">アプリ</a><a href="#about">事業者情報</a><a href="#contact">お問い合わせ</a></nav>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap">
+   <img src="img/kamon.svg" alt="ACE ONE技研の家紋（丸に梅鉢）">
+   <h1>ACE ONE技研</h1>
+   <p class="yomi">エースワンギケン</p>
+   <p class="lead">パソコンと暮らしの困りごとに。<br><span class="nb">熊本のパソコンサポート・</span><span class="nb">アプリ開発</span></p>
+   <a class="tel" href="tel:0120835119"><span>0120-835-119</span><small>フリーダイヤル</small></a>
+  </div>
+ </div>
+
+ <section id="service">
+  <div class="wrap">
+   <h2>事業内容</h2>
+   <div class="grid">
+    <div class="card"><h3>パソコンサポート</h3><p>パソコンの設定・修理・データ復旧など。これまでの対応は約1万件です。</p></div>
+    <div class="card"><h3>Excelマクロ・ソフト開発</h3><p>Excel のマクロ（VBA）や、パソコンで使うソフトを作ります。</p></div>
+    <div class="card"><h3>スマホアプリ・Webアプリ開発</h3><p>Android・iOS のアプリや、ブラウザで使う Web アプリを作ります。</p></div>
+    <div class="card"><h3>介護関連サービス</h3><p>介護の現場で役立つ仕事を行います。</p></div>
+    <div class="card"><h3>農作物の栽培・加工・販売</h3><p>熊本の畑で育てた作物を、加工・販売します。</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="app">
+  <div class="wrap">
+   <h2>アプリ</h2>
+   <div class="app">
+    <img class="icon" src="img/diacalc-icon.png" alt="Dia+Calc のアイコン" width="72" height="72">
+    <div class="body">
+     <h3>Dia+Calc<span class="badge">近日公開</span></h3>
+     <p>現場で使える多機能電卓。標準・関数・測量・土木・建築・電気などの電卓と、便利な道具をひとつにまとめました。</p>
+     <p><a href="diacalc/privacy.html">プライバシーポリシー</a></p>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="about">
+  <div class="wrap">
+   <h2>事業者情報</h2>
+   <table class="info">
+    <tr><th>屋号</th><td>ACE ONE技研（エースワンギケン）</td></tr>
+    <tr><th>代表</th><td>中川 太</td></tr>
+    <tr><th>所在地</th><td>熊本県</td></tr>
+    <tr><th>開業</th><td>2026年11月</td></tr>
+    <tr><th>旧屋号</th><td>パソコン119、よろずや士</td></tr>
+    <tr><th>事業内容</th><td>パソコンサポート、Excelマクロ・ソフト開発、スマホアプリ・Webアプリ開発、介護関連サービス、農作物の栽培・加工・販売</td></tr>
+   </table>
+  </div>
+ </section>
+
+ <section id="contact" style="border-bottom:0">
+  <div class="wrap">
+   <h2>お問い合わせ</h2>
+   <div class="contact">
+    <div class="card"><h3>お電話</h3><a href="tel:0120835119">0120-835-119</a><p>フリーダイヤル</p></div>
+    <div class="card"><h3>メール</h3><a href="mailto:info@jp-aceone.com">info@jp-aceone.com</a><p>アプリについては dev@jp-aceone.com</p></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p>&copy; 2026 ACE ONE技研</p>
+ </div>
+</footer>
+</body>
+</html>

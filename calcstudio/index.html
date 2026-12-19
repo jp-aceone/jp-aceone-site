@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CalcStudio（カルクスタジオ）｜公式200以上のえらべる電卓｜ACE ONE技研</title>
+<meta name="description" content="200以上の公式を、この1台に。標準・関数・基数・測量・土木・建築・電気の7種の電卓と、座標帳・野帳・日報などの道具をひとつにまとめた電卓アプリです。">
+<link rel="icon" href="../img/kamon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<meta property="og:title" content="CalcStudio（カルクスタジオ）｜公式200以上のえらべる電卓">
+<meta property="og:description" content="現場の計算から、毎日の事務・勉強まで。ふだんは普通の電卓。［公式］を押して、数を入れるだけ。">
+<meta property="og:image" content="https://jp-aceone.com/img/calcstudio-icon.png">
+<meta property="og:url" content="https://jp-aceone.com/calcstudio/">
+<meta property="og:type" content="website">
+<style>
+:root{--navy:#16365A;--navy-2:#0F2944;--ink:#1D2733;--sub:#5A6370;--line:#E3E7EC;--soft:#EEF3F8;--red:#12304A;--gold:#E8B64A}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;color:var(--ink);background:#fff;line-height:1.8;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.white{filter:brightness(0) invert(1)}
+
+header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:600;font-size:1.08em;letter-spacing:.04em;white-space:nowrap}
+.brand img{width:28px;height:28px}
+nav a{color:rgba(255,255,255,.82);text-decoration:none;margin-left:22px;font-size:.92em}
+nav a:hover{color:#fff}
+
+.hero{background:#12304A;color:#fff;padding:56px 0 64px}
+.hero .wrap{display:flex;align-items:center;gap:40px;flex-wrap:wrap}
+.hero .icon{width:160px;height:160px;border-radius:36px;flex:none;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.hero .text{flex:1;min-width:260px}
+.hero .yomi{margin:0;font-size:.9em;letter-spacing:.2em;color:var(--gold)}
+.hero h1{font-size:2.4em;line-height:1.3;margin:2px 0 0;font-weight:600;letter-spacing:.06em}
+.hero .sub{margin:16px 0 0;font-size:1.05em;line-height:1.9;color:rgba(255,255,255,.9)}
+.hero .badges{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
+.pill{display:inline-block;padding:6px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.55);font-size:.88em}
+.pill.soon{background:var(--gold);color:#12304A;border-color:var(--gold);font-weight:600}
+
+section{padding:60px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+.label{font-size:.78em;letter-spacing:.18em;color:var(--red);font-weight:600;margin:0}
+section h2{font-size:1.5em;margin:4px 0 26px;font-weight:600;line-height:1.4}
+
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.point{background:var(--soft);border-radius:14px;padding:20px 22px}
+.point h3{margin:0 0 6px;font-size:1.05em;font-weight:600}
+.point p{margin:0;font-size:.93em;color:var(--sub)}
+
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.game{border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.game h3{margin:0 0 8px;font-size:1.08em;font-weight:600;color:var(--red);display:flex;align-items:center;gap:8px}
+.tag{font-size:.72em;font-weight:700;border-radius:4px;padding:1px 8px;white-space:nowrap}
+.tag.free{background:#E4F2F0;color:#0F5D57}.tag.plus{background:#FBEED3;color:#7A5310}
+.game p.body{margin:0;font-size:.93em;color:var(--ink)}
+.game ul{margin:0;padding-left:1.2em;font-size:.93em}
+.game li{margin:2px 0}
+.game p{margin:8px 0 0;font-size:.9em;color:var(--sub)}
+
+table.price{border-collapse:collapse;width:100%;max-width:640px}
+table.price th,table.price td{border-bottom:1px solid var(--line);padding:12px 8px;text-align:left;vertical-align:top}
+table.price th{width:10em;color:var(--sub);font-weight:400}
+.note{font-size:.88em;color:var(--sub);margin:14px 0 0}
+
+footer{background:var(--navy-2);color:rgba(255,255,255,.7);padding:28px 0;font-size:.85em}
+footer .wrap{text-align:center}
+footer a{color:rgba(255,255,255,.85)}
+
+@media (max-width:760px){
+ nav{display:none}
+ .hero{padding:40px 0 48px}
+ .hero .icon{width:112px;height:112px;border-radius:26px}
+ .hero h1{font-size:1.9em}
+ section{padding:46px 0}
+ section h2{font-size:1.3em}
+ table.price th{width:7em}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="brand" href="../"><img class="white" src="../img/kamon.svg" alt="">ACE ONE技研</a>
+  <nav><a href="#feature">特長</a><a href="#calc">電卓</a><a href="#price">料金</a><a href="#contact">お問い合わせ</a></nav>
+ </div>
+</header>
+
+<main>
+ <div class="hero">
+  <div class="wrap">
+   <img class="icon" src="../img/calcstudio-icon.png" alt="CalcStudio のアイコン" width="160" height="160" style="border:3px solid var(--gold)">
+   <div class="text">
+    <p class="yomi">カルクスタジオ</p>
+    <h1 style="color:var(--gold)">CalcStudio</h1>
+    <p class="sub"><b style="font-size:1.25em;color:#fff">200以上の公式を、この1台に。</b><br>現場の計算から、毎日の事務・勉強まで。ふだんは普通の電卓。［公式］を押して、数を入れるだけ。</p>
+    <div class="badges">
+     <span class="pill soon">近日公開</span>
+     <span class="pill">iPhone・iPad</span>
+     <span class="pill">Android</span>
+    </div>
+   </div>
+  </div>
+ </div>
+
+ <section id="feature">
+  <div class="wrap">
+   <p class="label">FEATURE</p>
+   <h2>特長</h2>
+   <div class="points">
+    <div class="point"><h3>はじめの7日間無料</h3><p>全部の機能を、申し込みなしでお試しいただけます。8日目からも、標準・関数・基数電卓と公式10本などは無料のまま使えます。</p></div>
+    <div class="point"><h3>えらべる7種の電卓</h3><p>標準・関数・基数・測量・土木・建築・電気。使わない電卓は一覧から隠せて、並び順も自由に変えられます。</p></div>
+    <div class="point"><h3>プラス 月300円</h3><p>200以上の公式の全部と、専門の電卓・道具が使えます。広告なし。いつでも解約できます。</p></div>
+    <div class="point"><h3>記録はスマホの中だけ</h3><p>入れた数や記録はスマートフォンの中にだけ保存します。作者のサーバーには送りません。</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="calc">
+  <div class="wrap">
+   <p class="label">CALCULATORS</p>
+   <h2>7種の電卓と、使える道具<span style="font-size:.6em;color:var(--sub);margin-left:12px">公式は合わせて200以上</span></h2>
+   <div class="games">
+    <div class="game">
+     <h3>標準電卓<span class="tag free">無料</span></h3>
+     <p class="body">割り勘・お釣り、和暦⇔西暦、インボイスの消費税、ローン、減価償却、割増賃金、日数計算（営業日）</p>
+    </div>
+    <div class="game">
+     <h3>関数電卓（グラフつき）<span class="tag free">無料</span></h3>
+     <p class="body">2次方程式、行列、統計（平均・標準偏差・回帰）、梁のたわみ、ねじの下穴径、単位換算、学生向け（高校・大学）</p>
+    </div>
+    <div class="game">
+     <h3>基数電卓（2・8・10・16進）<span class="tag free">無料</span></h3>
+     <p class="body">IPアドレスとサブネット、データ容量の換算</p>
+    </div>
+    <div class="game">
+     <h3>測量電卓<span class="tag plus">プラス</span></h3>
+     <p class="body">座標から距離・方向角、杭打ち、面積の分割、水準測量、トラバース、平面直角座標⇔緯度経度</p>
+    </div>
+    <div class="game">
+     <h3>土木電卓<span class="tag plus">プラス</span></h3>
+     <p class="body">土量計算（平均断面法）、ダンプの運搬台数、法面、コンクリートの数量</p>
+    </div>
+    <div class="game">
+     <h3>建築電卓<span class="tag plus">プラス</span></h3>
+     <p class="body">仕上げ材の数量、等分割付、階段、屋根、鉄筋・鋼材の重量</p>
+    </div>
+    <div class="game">
+     <h3>電気電卓<span class="tag plus">プラス</span></h3>
+     <p class="body">電圧降下、三相の電力、照度、太陽光の発電量、換気量、配管の摩擦損失</p>
+    </div>
+   </div>
+   <table class="price" style="margin-top:28px;max-width:none">
+    <tr><th>自分で作る</th><td>マイ電卓（好きなキーで自分専用の電卓を3つまで）、キーの並び替え、PG作成（計算の手順を自分で書いて保存し、くり返し使う）</td></tr>
+    <tr><th>現場の記録</th><td>座標帳・レベルブック（野帳）・日報。CSVでメール送信・保存・読み込み</td></tr>
+    <tr><th>ネットワーク</th><td>WAN/LAN診断（つながり・同じLANの機器・Ping・DNS・速さ）。Wi-Fiアナライザーは Android だけ</td></tr>
+    <tr><th>そのほか</th><td>時計・タイマー、国会の会議録を調べる、ホームの天気予報（出典：気象庁ホームページ）、6種類のテーマ</td></tr>
+    <tr><th>iPhone だけ</th><td>Siri・アクションボタン・ウィジェットから使える</td></tr>
+   </table>
+  </div>
+ </section>
+
+ <section id="price">
+  <div class="wrap">
+   <p class="label">PRICE</p>
+   <h2>料金のしくみ</h2>
+   <table class="price">
+    <tr><th>はじめの7日間</th><td>全部の機能が無料（申し込み不要）</td></tr>
+    <tr><th>8日目から</th><td>標準・関数・基数電卓のキーの計算、公式10本、時計・タイマーなどは無料のまま（ホームに広告が出ます）</td></tr>
+    <tr><th>プラス 月300円</th><td>測量・土木・建築・電気電卓、200以上の公式の全部、マイ電卓・PG作成、現場の記録、ネットワークの道具。広告なし</td></tr>
+   </table>
+   <p class="note">プラスは月ごとの自動更新で、期間が終わる24時間前までに解約しない限り、自動で更新されます。解約は、iPhone は「設定」＞ 自分の名前 ＞「サブスクリプション」、Android は Google Play ストアの「お支払いと定期購入」＞「定期購入」からできます。</p>
+  </div>
+ </section>
+
+ <section id="contact">
+  <div class="wrap">
+   <p class="label">CONTACT</p>
+   <h2>お問い合わせ</h2>
+   <p>CalcStudio についてのお問い合わせは、<a href="mailto:dev@jp-aceone.com">dev@jp-aceone.com</a> までお送りください。</p>
+   <p><a href="privacy.html">CalcStudio プライバシーポリシー</a>　<a href="terms.html">利用規約</a></p>
+   <p class="note">計算結果を設計・施工・申請・契約などに使うときは、元の資料や公的な基準と照らし合わせて確かめてください。</p>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span><a href="../">ACE ONE技研</a>　&copy; 2026 ACE ONE技研</span>
+ </div>
+</footer>
+</body>
+</html>

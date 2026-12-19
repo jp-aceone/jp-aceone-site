@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>知遊堂（ちゆうどう）｜ナンプレ・トランプ・麻雀牌などの脳トレ集｜ACE ONE技研</title>
+<meta name="description" content="ナンプレ20種類・トランプ・麻雀牌・連珠・数字パズル・言葉のクイズをひとつにまとめた、通信なし・広告なしの脳トレのゲーム集です。">
+<link rel="icon" href="../img/kamon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<meta property="og:title" content="知遊堂（ちゆうどう）｜通信なし・広告なしの脳トレ集">
+<meta property="og:description" content="ナンプレ20種類・トランプ・麻雀牌・連珠・数字パズル・言葉のクイズ。すき間時間にひと遊び。">
+<meta property="og:image" content="https://jp-aceone.com/img/chiyudou-512.png">
+<meta property="og:url" content="https://jp-aceone.com/chiyudou/">
+<meta property="og:type" content="website">
+<style>
+:root{--navy:#16365A;--navy-2:#0F2944;--ink:#1D2733;--sub:#5A6370;--line:#E3E7EC;--soft:#EEF3F8;--red:#7A1E1E;--gold:#C9A24A}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;color:var(--ink);background:#fff;line-height:1.8;-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.white{filter:brightness(0) invert(1)}
+
+header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:600;font-size:1.08em;letter-spacing:.04em;white-space:nowrap}
+.brand img{width:28px;height:28px}
+nav a{color:rgba(255,255,255,.82);text-decoration:none;margin-left:22px;font-size:.92em}
+nav a:hover{color:#fff}
+
+.hero{background:linear-gradient(160deg,var(--red),#4A1010);color:#fff;padding:56px 0 64px}
+.hero .wrap{display:flex;align-items:center;gap:40px;flex-wrap:wrap}
+.hero .icon{width:160px;height:160px;border-radius:36px;flex:none;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.hero .text{flex:1;min-width:260px}
+.hero .yomi{margin:0;font-size:.9em;letter-spacing:.2em;color:var(--gold)}
+.hero h1{font-size:2.4em;line-height:1.3;margin:2px 0 0;font-weight:600;letter-spacing:.06em}
+.hero .sub{margin:16px 0 0;font-size:1.05em;line-height:1.9;color:rgba(255,255,255,.9)}
+.hero .badges{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
+.pill{display:inline-block;padding:6px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.55);font-size:.88em}
+.pill.soon{background:#fff;color:var(--red);border-color:#fff;font-weight:600}
+
+section{padding:60px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+.label{font-size:.78em;letter-spacing:.18em;color:var(--red);font-weight:600;margin:0}
+section h2{font-size:1.5em;margin:4px 0 26px;font-weight:600;line-height:1.4}
+
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.point{background:var(--soft);border-radius:14px;padding:20px 22px}
+.point h3{margin:0 0 6px;font-size:1.05em;font-weight:600}
+.point p{margin:0;font-size:.93em;color:var(--sub)}
+
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.game{border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.game h3{margin:0 0 8px;font-size:1.08em;font-weight:600;color:var(--red)}
+.game ul{margin:0;padding-left:1.2em;font-size:.93em}
+.game li{margin:2px 0}
+.game p{margin:8px 0 0;font-size:.9em;color:var(--sub)}
+
+table.price{border-collapse:collapse;width:100%;max-width:640px}
+table.price th,table.price td{border-bottom:1px solid var(--line);padding:12px 8px;text-align:left;vertical-align:top}
+table.price th{width:10em;color:var(--sub);font-weight:400}
+.note{font-size:.88em;color:var(--sub);margin:14px 0 0}
+
+footer{background:var(--navy-2);color:rgba(255,255,255,.7);padding:28px 0;font-size:.85em}
+footer .wrap{text-align:center}
+footer a{color:rgba(255,255,255,.85)}
+
+@media (max-width:760px){
+ nav{display:none}
+ .hero{padding:40px 0 48px}
+ .hero .icon{width:112px;height:112px;border-radius:26px}
+ .hero h1{font-size:1.9em}
+ section{padding:46px 0}
+ section h2{font-size:1.3em}
+ table.price th{width:7em}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="brand" href="../"><img class="white" src="../img/kamon.svg" alt="">ACE ONE技研</a>
+  <nav><a href="#feature">特長</a><a href="#games">ゲーム</a><a href="#price">料金</a><a href="#contact">お問い合わせ</a></nav>
+ </div>
+</header>
+
+<main>
+ <div class="hero">
+  <div class="wrap">
+   <img class="icon" src="../img/chiyudou-512.png" alt="知遊堂のアイコン" width="160" height="160">
+   <div class="text">
+    <p class="yomi">ちゆうどう</p>
+    <h1>知遊堂</h1>
+    <p class="sub">すき間の時間に、ちょっと頭をつかってひと休み。<br>ナンプレ・トランプ・麻雀牌・連珠・数字のパズル・言葉のクイズをひとつにまとめた、脳トレのゲーム集です。</p>
+    <div class="badges">
+     <span class="pill soon">近日公開</span>
+     <span class="pill">iPhone・iPad</span>
+     <span class="pill">Android</span>
+    </div>
+   </div>
+  </div>
+ </div>
+
+ <section id="feature">
+  <div class="wrap">
+   <p class="label">FEATURE</p>
+   <h2>特長</h2>
+   <div class="points">
+    <div class="point"><h3>通信なし・広告なし</h3><p>遊ぶのにインターネットは使いません。広告も出ません。電車の中や機内モードでも、そのまま遊べます。</p></div>
+    <div class="point"><h3>問題は毎回アプリが作る</h3><p>ナンプレは解くたびに新しい問題。答えは必ず1つです。麻雀牌合わせも、最後まで解ける並びだけを配ります。</p></div>
+    <div class="point"><h3>解けたら「天晴」</h3><p>ナンプレを解いたときや、強い相手に勝ったときは、扇子を持った竜が「天晴」と祝ってくれます。</p></div>
+    <div class="point"><h3>記録はスマホの中だけ</h3><p>登録は要りません。遊んだ記録はスマートフォンの中だけに保存します。作者は個人情報を集めません。</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="games">
+  <div class="wrap">
+   <p class="label">GAMES</p>
+   <h2>入っているゲーム</h2>
+   <div class="games">
+    <div class="game">
+     <h3>ナンプレ（20種類）</h3>
+     <ul>
+      <li>9×9：標準・X（対角線）・ジグソー・プラス（2枚重ね）・サムライ（5枚重ね）・窓・キラー・不等号・偶数奇数・連続</li>
+      <li>16×16：上の10種類をすべて、大きな盤で</li>
+      <li>難しさは5段階（入門・初級・中級・上級・達人）</li>
+      <li>今日の1問、問題を送る、仲間の記録、新聞問題（手で入れて解く）</li>
+     </ul>
+    </div>
+    <div class="game">
+     <h3>トランプ</h3>
+     <ul>
+      <li>クロンダイク（ソリティア）</li>
+      <li>フリーセル</li>
+      <li>スパイダーソリティア</li>
+      <li>神経衰弱</li>
+     </ul>
+     <p>札を指でつかんで運べます。完成すると花火が上がります。</p>
+    </div>
+    <div class="game">
+     <h3>麻雀牌を使ったゲーム</h3>
+     <ul>
+      <li>麻雀牌合わせ①：積み重ねた牌から、同じ絵柄の2枚を取っていく1人遊び</li>
+      <li>麻雀牌合わせ②：2枚を、曲がり2回までの道でつないで取る1人遊び</li>
+     </ul>
+    </div>
+    <div class="game">
+     <h3>盤のゲーム（アプリと対戦）</h3>
+     <ul>
+      <li>リバーシ：強さ5段階</li>
+      <li>連珠：五目並べを競技の決まりにしたもの。15路の盤で、黒には三三・四四・長連の禁じ手。強さ5段階</li>
+     </ul>
+    </div>
+    <div class="game">
+     <h3>数字ゲーム（9種類）</h3>
+     <ul>
+      <li>メイク10・ヒット＆ブロー・15パズル</li>
+      <li>暗算タイムアタック・数字の合体・魔方陣</li>
+      <li>合計パズル・爆弾さがし・虫食い算</li>
+     </ul>
+    </div>
+    <div class="game">
+     <h3>言葉のクイズ</h3>
+     <ul>
+      <li>漢字・四字熟語クイズ</li>
+      <li>ことわざクイズ</li>
+     </ul>
+     <p>見た目のテーマは6種類。ゲームの一覧は、長押しで並べ替え・隠すができます。</p>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="price">
+  <div class="wrap">
+   <p class="label">PRICE</p>
+   <h2>料金</h2>
+   <table class="price">
+    <tr><th>はじめの7日間</th><td>すべてのゲームを無料で遊べます（申し込みは要りません）</td></tr>
+    <tr><th>8日目から</th><td>定期購入（月80円）で、すべてのゲームを遊べます</td></tr>
+   </table>
+   <p class="note">定期購入は、期間が終わる24時間前までに解約しない限り、自動で更新されます。解約は、iPhone は「設定」＞ 自分の名前 ＞「サブスクリプション」、Android は Google Play ストアの「お支払いと定期購入」＞「定期購入」からできます。</p>
+  </div>
+ </section>
+
+ <section id="contact">
+  <div class="wrap">
+   <p class="label">CONTACT</p>
+   <h2>お問い合わせ</h2>
+   <p>知遊堂についてのお問い合わせは、<a href="mailto:dev@jp-aceone.com">dev@jp-aceone.com</a> までお送りください。</p>
+   <p><a href="privacy.html">知遊堂 プライバシーポリシー</a></p>
+   <p class="note">「ナンプレ」は数字を入れるパズルの一般的な呼び名です。新聞・雑誌・本の問題は、それぞれの発行元の著作物です。手で入れた問題は、ご自分で楽しむためだけにお使いください。</p>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span><a href="../">ACE ONE技研</a>　&copy; 2026 ACE ONE技研</span>
+ </div>
+</footer>
+</body>
+</html>

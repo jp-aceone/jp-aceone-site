@@ -53,7 +53,9 @@ section h2{font-size:1.5em;margin:4px 0 26px;font-weight:600;line-height:1.4}
 .game h3{margin:0 0 8px;font-size:1.08em;font-weight:600;color:var(--red);display:flex;align-items:center;gap:8px}
 .tag{font-size:.72em;font-weight:700;border-radius:4px;padding:1px 8px;white-space:nowrap}
 .tag.free{background:#E4F2F0;color:#0F5D57}.tag.plus{background:#FBEED3;color:#7A5310}
-.game p.body{margin:0;font-size:.93em;color:var(--ink)}
+.game p.keys{margin:0 0 8px;font-size:.85em;color:var(--sub)}
+.game p.body{margin:6px 0 0;font-size:.93em;color:var(--ink)}
+.game p.body .tag{font-size:.78em;margin-right:4px}
 .game ul{margin:0;padding-left:1.2em;font-size:.93em}
 .game li{margin:2px 0}
 .game p{margin:8px 0 0;font-size:.9em;color:var(--sub)}
@@ -120,41 +122,52 @@ footer a{color:rgba(255,255,255,.85)}
   <div class="wrap">
    <p class="label">CALCULATORS</p>
    <h2>7種の電卓と、使える道具<span style="font-size:.6em;color:var(--sub);margin-left:12px">公式は合わせて200以上</span></h2>
+   <p class="note" style="margin:-14px 0 20px">電卓の札は、電卓そのもの（キーの計算）が無料かプラスか。公式は、電卓ごとに「無料」「プラス」に分けて書いています。はじめの7日間は全部使えます。</p>
    <div class="games">
     <div class="game">
      <h3>標準電卓<span class="tag free">無料</span></h3>
-     <p class="body">割り勘・お釣り、和暦⇔西暦、インボイスの消費税、ローン、減価償却、割増賃金、日数計算（営業日）</p>
+     <p class="keys">税込・税抜、メモリー、00 キー</p>
+     <p class="body"><span class="tag free">無料</span> 割り勘・お釣り、和暦⇔西暦、年齢・干支・学校の年の早見（3本）</p>
+     <p class="body"><span class="tag plus">プラス</span> インボイスの消費税、掛け率・利益率・原価率、ローン、借りられる額、返済の回数、割賦、複利の年金、減価償却、損益分岐点、割増賃金、時間計算、日数計算（営業日）（12本）</p>
     </div>
     <div class="game">
      <h3>関数電卓（グラフつき）<span class="tag free">無料</span></h3>
-     <p class="body">2次方程式、行列、統計（平均・標準偏差・回帰）、梁のたわみ、ねじの下穴径、単位換算、学生向け（高校・大学）</p>
+     <p class="keys">三角関数・対数・度分秒・分数・座標変換、式のグラフ</p>
+     <p class="body"><span class="tag free">無料</span> 2次方程式・2次関数、三角比の表、等加速度運動、物質量（mol）の換算、有効数字、物理定数の一覧（6本）</p>
+     <p class="body"><span class="tag plus">プラス</span> 連立方程式、行列、統計（平均・標準偏差・回帰・検定）、梁のたわみ、ねじの下穴径、切削、単位換算、学生向け（高校・大学）など（76本）</p>
     </div>
     <div class="game">
      <h3>基数電卓（2・8・10・16進）<span class="tag free">無料</span></h3>
-     <p class="body">IPアドレスとサブネット、データ容量の換算</p>
+     <p class="keys">論理演算・シフト</p>
+     <p class="body"><span class="tag free">無料</span> データ容量の換算（1本）</p>
+     <p class="body"><span class="tag plus">プラス</span> IPアドレスとサブネット、サブネットマスク⇔ビット数、データの転送時間、色のコード、文字⇔文字コード（5本）</p>
     </div>
     <div class="game">
      <h3>測量電卓<span class="tag plus">プラス</span></h3>
-     <p class="body">座標から距離・方向角、杭打ち、面積の分割、水準測量、トラバース、平面直角座標⇔緯度経度</p>
+     <p class="keys">測量でよく使うキー付き</p>
+     <p class="body"><span class="tag plus">プラス</span> 座標から距離・方向角、杭打ち、面積の分割、水準測量、トラバース、平面直角座標⇔緯度経度 など（60本）</p>
     </div>
     <div class="game">
      <h3>土木電卓<span class="tag plus">プラス</span></h3>
-     <p class="body">土量計算（平均断面法）、ダンプの運搬台数、法面、コンクリートの数量</p>
+     <p class="keys">土木でよく使うキー付き</p>
+     <p class="body"><span class="tag plus">プラス</span> 土量計算（平均断面法）、ダンプの運搬台数、法面、コンクリートの数量 など（10本）</p>
     </div>
     <div class="game">
      <h3>建築電卓<span class="tag plus">プラス</span></h3>
-     <p class="body">仕上げ材の数量、等分割付、階段、屋根、鉄筋・鋼材の重量</p>
+     <p class="keys">建築でよく使うキー付き</p>
+     <p class="body"><span class="tag plus">プラス</span> 仕上げ材の数量、等分割付、階段、屋根、鉄筋・鋼材の重量 など（12本）</p>
     </div>
     <div class="game">
      <h3>電気電卓<span class="tag plus">プラス</span></h3>
-     <p class="body">電圧降下、三相の電力、照度、太陽光の発電量、換気量、配管の摩擦損失</p>
+     <p class="keys">電気でよく使うキー付き</p>
+     <p class="body"><span class="tag plus">プラス</span> 電圧降下、三相の電力、照度、太陽光の発電量、換気量、配管の摩擦損失 など（31本）</p>
     </div>
    </div>
    <table class="price" style="margin-top:28px;max-width:none">
-    <tr><th>自分で作る</th><td>マイ電卓（好きなキーで自分専用の電卓を3つまで）、キーの並び替え、PG作成（計算の手順を自分で書いて保存し、くり返し使う）</td></tr>
-    <tr><th>現場の記録</th><td>座標帳・レベルブック（野帳）・日報。CSVでメール送信・保存・読み込み</td></tr>
-    <tr><th>ネットワーク</th><td>WAN/LAN診断（つながり・同じLANの機器・Ping・DNS・速さ）。Wi-Fiアナライザーは Android だけ</td></tr>
-    <tr><th>そのほか</th><td>時計・タイマー、国会の会議録を調べる、ホームの天気予報（出典：気象庁ホームページ）、6種類のテーマ</td></tr>
+    <tr><th>自分で作る<br><span class="tag plus">プラス</span></th><td>マイ電卓（好きなキーで自分専用の電卓を3つまで）、キーの並び替え、PG作成（計算の手順を自分で書いて保存し、くり返し使う）</td></tr>
+    <tr><th>現場の記録<br><span class="tag plus">プラス</span></th><td>座標帳・レベルブック（野帳）・日報。CSVでメール送信・保存・読み込み</td></tr>
+    <tr><th>ネットワーク<br><span class="tag plus">プラス</span></th><td>WAN/LAN診断（つながり・同じLANの機器・Ping・DNS・速さ）。Wi-Fiアナライザーは Android だけ</td></tr>
+    <tr><th>そのほか<br><span class="tag free">無料</span></th><td>時計・タイマー、国会の会議録を調べる、ホームの天気予報（出典：気象庁ホームページ）、6種類のテーマ</td></tr>
     <tr><th>iPhone だけ</th><td>Siri・アクションボタン・ウィジェットから使える</td></tr>
    </table>
   </div>

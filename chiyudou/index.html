@@ -40,6 +40,12 @@ nav a:hover{color:#fff}
 .store{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:14px}
 .store a{display:inline-block;line-height:0}
 .store img.gp{margin:-9px}
+/* パソコンで見ている人には QR コードを出す。スマホの人には、その機種のストアのロゴだけを出す（2026-12-24） */
+.qr{display:none;align-items:center;gap:10px;margin-left:6px;font-size:.82em;line-height:1.5;color:inherit}
+.qr span{opacity:.8}
+.qr img{width:92px;height:92px;border-radius:6px;background:#fff}
+html.pc .qr{display:flex}
+html.ios .store a.gp-link,html.android .store a.as-link{display:none}
 
 section{padding:60px 0;border-bottom:1px solid var(--line)}
 section:last-of-type{border-bottom:0}
@@ -79,6 +85,13 @@ footer a{color:rgba(255,255,255,.85)}
  table.price th{width:7em}
 }
 </style>
+<script>
+// 見ている機種の目印を付ける（ios／android／pc）。iPad はパソコンと同じ名乗りをすることがあるので、さわれる画面かどうかも見る
+(function(){var ua=navigator.userAgent||'',c='pc';
+if(/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1))c='ios';
+else if(/Android/.test(ua))c='android';
+document.documentElement.classList.add(c);})();
+</script>
 </head>
 <body>
 <header>
@@ -101,7 +114,7 @@ footer a{color:rgba(255,255,255,.85)}
      <span class="pill">iPhone・iPad</span>
      <span class="pill">Android</span>
     </div>
-    <div class="store"><a href="https://apps.apple.com/jp/app/id6849651033"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ja-jp" alt="App Store からダウンロード" height="40" class="as"></a><a href="https://play.google.com/store/apps/details?id=jp.aceone.chiyudou"><img src="https://play.google.com/intl/ja/badges/static/images/badges/ja_badge_web_generic.png" alt="Google Play で手に入れよう" height="58" class="gp"></a></div>
+    <div class="store"><a class="as-link" href="https://apps.apple.com/jp/app/id6849651033"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ja-jp" alt="App Store からダウンロード" height="40" class="as"></a><a class="gp-link" href="https://play.google.com/store/apps/details?id=jp.aceone.chiyudou"><img src="https://play.google.com/intl/ja/badges/static/images/badges/ja_badge_web_generic.png" alt="Google Play で手に入れよう" height="58" class="gp"></a><div class="qr"><img src="/img/qr-chiyudou.png" alt="知遊堂 のストアを開く QR コード" width="92" height="92"><span>スマホのカメラで<br>読み取ると、<br>ストアが開きます</span></div></div>
    </div>
   </div>
  </div>

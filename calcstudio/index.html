@@ -68,6 +68,9 @@ table.price th{width:10em;color:var(--sub);font-weight:400}
 .store{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:14px}
 .store a{display:inline-block;line-height:0}
 .store img.gp{margin:-9px}
+.movie{display:inline-block;margin-top:16px;padding:9px 20px;border-radius:999px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-weight:600;font-size:.95em}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:4px 2px 14px;-webkit-overflow-scrolling:touch}
+.shots img{flex:0 0 auto;width:220px;height:auto;border-radius:14px;box-shadow:0 2px 10px rgba(0,0,0,.18)}
 .tm{font-size:.82em;margin-top:6px;opacity:.85}
 footer{background:var(--navy-2);color:rgba(255,255,255,.7);padding:28px 0;font-size:.85em}
 footer .wrap{text-align:center}
@@ -106,6 +109,7 @@ footer a{color:rgba(255,255,255,.85)}
      <span class="pill">Android</span>
     </div>
     <div class="store"><a href="https://apps.apple.com/jp/app/id6848250731"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ja-jp" alt="App Store からダウンロード" height="40" class="as"></a><a href="https://play.google.com/store/apps/details?id=jp.aceone.calcstudio"><img src="https://play.google.com/intl/ja/badges/static/images/badges/ja_badge_web_generic.png" alt="Google Play で手に入れよう" height="58" class="gp"></a></div>
+    <a class="movie" href="https://youtu.be/vkrsZU0hitA">▶ 使い方の動画を見る（YouTube・4分半）</a>
    </div>
   </div>
  </div>
@@ -123,6 +127,22 @@ footer a{color:rgba(255,255,255,.85)}
   </div>
  </section>
 
+ <section id="screen">
+  <div class="wrap">
+   <p class="label">SCREEN</p>
+   <h2>画面</h2>
+   <div class="shots">
+    <img src="../img/calcstudio-shot-a.jpg" alt="はじめから無料の電卓3つ（標準・関数・基数）" width="540" height="1173" loading="lazy">
+    <img src="../img/calcstudio-shot-b.jpg" alt="プラスの電卓4つ（測量・土木・建築・電気）" width="540" height="1173" loading="lazy">
+    <img src="../img/calcstudio-shot-c.jpg" alt="無料の電卓の公式の一覧" width="540" height="1173" loading="lazy">
+    <img src="../img/calcstudio-shot-d.jpg" alt="プラスの電卓の公式の一覧" width="540" height="1173" loading="lazy">
+    <img src="../img/calcstudio-shot-h.jpg" alt="公式の例（割り勘と、三角形を解く）" width="540" height="1173" loading="lazy">
+    <img src="../img/calcstudio-shot-k.jpg" alt="時計・タイマー" width="540" height="1173" loading="lazy">
+   </div>
+   <p class="note">横に送ると、続きが見られます。</p>
+  </div>
+ </section>
+
  <section id="calc">
   <div class="wrap">
    <p class="label">CALCULATORS</p>
@@ -131,7 +151,7 @@ footer a{color:rgba(255,255,255,.85)}
    <div class="games">
     <div class="game">
      <h3>標準電卓<span class="tag free">無料</span></h3>
-     <p class="keys">税込・税抜、メモリー、00 キー</p>
+     <p class="keys">税込・税抜、税率の登録（20個まで）、割引・割増、答えの合計 GT、かっこ、メモリー、00・000 キー</p>
      <p class="body"><span class="tag free">無料</span> 割り勘・お釣り、和暦⇔西暦、年齢・干支・学校の年の早見（3本）</p>
      <p class="body"><span class="tag plus">プラス</span> インボイスの消費税、掛け率・利益率・原価率、ローン、借りられる額、返済の回数、割賦、複利の年金、減価償却、損益分岐点、割増賃金、時間計算、日数計算（営業日）（12本）</p>
     </div>
@@ -172,7 +192,7 @@ footer a{color:rgba(255,255,255,.85)}
     <tr><th>自分で作る<br><span class="tag plus">プラス</span></th><td>マイ電卓（好きなキーで自分専用の電卓を3つまで）、キーの並び替え、PG作成（計算の手順を自分で書いて保存し、くり返し使う）</td></tr>
     <tr><th>現場の記録<br><span class="tag plus">プラス</span></th><td>座標帳・レベルブック（野帳）・日報。CSVでメール送信・保存・読み込み</td></tr>
     <tr><th>ネットワーク<br><span class="tag plus">プラス</span></th><td>WAN/LAN診断（つながり・同じLANの機器・Ping・DNS・速さ）。Wi-Fiアナライザーは Android だけ</td></tr>
-    <tr><th>そのほか<br><span class="tag free">無料</span></th><td>時計・タイマー、国会の会議録を調べる、ホームの天気予報（出典：気象庁ホームページ）、6種類のテーマ</td></tr>
+    <tr><th>そのほか<br><span class="tag free">無料</span></th><td>時計・タイマー、国会の会議録を調べる、使い方の動画、6種類のテーマ</td></tr>
     <tr><th>iPhone だけ</th><td>Siri・アクションボタン・ウィジェットから使える</td></tr>
    </table>
   </div>
@@ -184,7 +204,7 @@ footer a{color:rgba(255,255,255,.85)}
    <h2>料金のしくみ</h2>
    <table class="price">
     <tr><th>はじめの7日間</th><td>全部の機能が無料（申し込み不要）</td></tr>
-    <tr><th>8日目から</th><td>標準・関数・基数電卓のキーの計算、公式10本、時計・タイマーなどは無料のまま（ホームに広告が出ます）</td></tr>
+    <tr><th>8日目から</th><td>標準・関数・基数電卓のキーの計算、公式10本、時計・タイマーなどは無料のまま（無料の画面に広告が出ます）</td></tr>
     <tr><th>プラス 月300円</th><td>測量・土木・建築・電気電卓、200以上の公式の全部、マイ電卓・PG作成、現場の記録、ネットワークの道具。広告なし</td></tr>
    </table>
    <p class="note">プラスは月ごとの自動更新で、期間が終わる24時間前までに解約しない限り、自動で更新されます。解約は、iPhone は「設定」＞ 自分の名前 ＞「サブスクリプション」、Android は Google Play ストアの「お支払いと定期購入」＞「定期購入」からできます。</p>

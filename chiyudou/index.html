@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>知遊堂（ちゆうどう）｜ナンプレ・トランプ・麻雀牌などの脳トレ集｜ACE ONE技研</title>
-<meta name="description" content="ナンプレ20種類・トランプ・麻雀牌・連珠・数字パズル・言葉のクイズをひとつにまとめた脳トレのゲーム集。ナンプレ以外は無料で遊べます。">
+<meta name="description" content="ナンプレ24種類・トランプ・麻雀牌・ラムネ・連珠・数字パズル・言葉遊びをひとつにまとめた脳トレのゲーム集。ナンプレ以外は無料で遊べます。">
 <link rel="icon" href="../img/kamon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
 <meta property="og:title" content="知遊堂（ちゆうどう）｜ナンプレ・トランプ・麻雀牌などの脳トレ集">
-<meta property="og:description" content="ナンプレ20種類・トランプ・麻雀牌・連珠・数字パズル・言葉のクイズ。すき間時間にひと遊び。">
+<meta property="og:description" content="ナンプレ24種類・トランプ・麻雀牌・ラムネ・連珠・数字パズル・言葉遊び。すき間時間にひと遊び。">
 <meta property="og:image" content="https://jp-aceone.com/img/chiyudou-512.png">
 <meta property="og:url" content="https://jp-aceone.com/chiyudou/">
 <meta property="og:type" content="website">
@@ -52,6 +52,8 @@ section:last-of-type{border-bottom:0}
 .label{font-size:.78em;letter-spacing:.18em;color:var(--red);font-weight:600;margin:0}
 section h2{font-size:1.5em;margin:4px 0 26px;font-weight:600;line-height:1.4}
 
+.news{margin:0;padding-left:1.3em}
+.news li{margin:4px 0}
 .points{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 .point{background:var(--soft);border-radius:14px;padding:20px 22px}
 .point h3{margin:0 0 6px;font-size:1.05em;font-weight:600}
@@ -69,6 +71,8 @@ section h2{font-size:1.5em;margin:4px 0 26px;font-weight:600;line-height:1.4}
 table.price{border-collapse:collapse;width:100%;max-width:640px}
 table.price th,table.price td{border-bottom:1px solid var(--line);padding:12px 8px;text-align:left;vertical-align:top}
 table.price th{width:10em;color:var(--sub);font-weight:400}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:4px 2px 14px;-webkit-overflow-scrolling:touch}
+.shots img{flex:0 0 auto;width:220px;height:auto;border-radius:14px;box-shadow:0 2px 10px rgba(0,0,0,.18)}
 .note{font-size:.88em;color:var(--sub);margin:14px 0 0}
 
 footer{background:var(--navy-2);color:rgba(255,255,255,.7);padding:28px 0;font-size:.85em}
@@ -97,7 +101,7 @@ document.documentElement.classList.add(c);})();
 <header>
  <div class="wrap">
   <a class="brand" href="../"><img class="white" src="../img/kamon.svg" alt="">ACE ONE技研</a>
-  <nav><a href="#feature">特長</a><a href="#games">ゲーム</a><a href="#price">料金</a><a href="#contact">お問い合わせ</a></nav>
+  <nav><a href="#feature">特長</a><a href="#screens">画面</a><a href="#games">ゲーム</a><a href="#price">料金</a><a href="#contact">お問い合わせ</a></nav>
  </div>
 </header>
 
@@ -108,7 +112,7 @@ document.documentElement.classList.add(c);})();
    <div class="text">
     <p class="yomi">ちゆうどう</p>
     <h1>知遊堂</h1>
-    <p class="sub">すき間の時間に、ちょっと頭をつかってひと休み。<br>ナンプレ・トランプ・麻雀牌・連珠・数字のパズル・言葉のクイズをひとつにまとめた、脳トレのゲーム集です。</p>
+    <p class="sub">すき間の時間に、ちょっと頭をつかってひと休み。<br>ナンプレ・トランプ・麻雀牌・ラムネ・連珠・数字のパズル・言葉遊びをひとつにまとめた、脳トレのゲーム集です。</p>
     <div class="badges">
      <span class="pill soon">公開中</span>
      <span class="pill">iPhone・iPad</span>
@@ -124,12 +128,43 @@ document.documentElement.classList.add(c);})();
    <p class="label">FEATURE</p>
    <h2>特長</h2>
    <div class="points">
-    <div class="point"><h3>ナンプレ以外は無料</h3><p>トランプ・麻雀牌・数字ゲーム・リバーシ・連珠・言葉のクイズは、ずっと無料で遊べます（ゲームの画面の下に広告が出ます）。はじめの7日間は、ナンプレも含めて全部無料・広告なしです。</p></div>
+    <div class="point"><h3>ナンプレ以外は無料</h3><p>トランプ・麻雀牌・爆弾さがし・ラムネ・リバーシ・連珠・数字ゲーム・言葉遊びは、ずっと無料で遊べます（ゲームの画面の下に広告が出ます）。はじめの7日間は、ナンプレも含めて全部無料・広告なしです。</p></div>
     <div class="point"><h3>電波がなくても遊べる</h3><p>ゲームそのものはインターネットを使いません。電車の中や機内モードでも、そのまま遊べます（広告はつながっているときだけ出ます）。</p></div>
-    <div class="point"><h3>問題は毎回アプリが作る</h3><p>ナンプレは解くたびに新しい問題。答えは必ず1つです。麻雀ソリティアも、最後まで解ける並びだけを配ります。</p></div>
+    <div class="point"><h3>必ず解ける問題だけ</h3><p>ナンプレの問題はアプリが作ります。答えは必ず1つです。麻雀牌のゲームは最後まで解ける並びだけ、爆弾さがしは当てずっぽうなしで解ける問題だけを出します。</p></div>
     <div class="point"><h3>解けたら「天晴」</h3><p>ナンプレを解いたときや、強い相手に勝ったときは、扇子を持った竜が「天晴」と祝ってくれます。</p></div>
     <div class="point"><h3>記録はスマホの中だけ</h3><p>登録は要りません。遊んだ記録はスマートフォンの中だけに保存します。作者は個人情報を集めません。</p></div>
    </div>
+  </div>
+ </section>
+
+ <section id="new">
+  <div class="wrap">
+   <p class="label">NEW</p>
+   <h2>1.0.1 で新しくなったところ</h2>
+   <ul class="news">
+    <li>ナンプレが20種類から24種類になりました。ナイト・温度計・矢印・サンドイッチを追加しました。</li>
+    <li>ナンプレの盤を2〜9枚つなぐ「MIX」を追加しました。「プラス」と「サムライ」は、MIXの中へ移動しました。</li>
+    <li>新しいゲーム「ラムネ」（7種類）と「並べ替え問題」を追加しました。</li>
+   </ul>
+  </div>
+ </section>
+
+ <section id="screens">
+  <div class="wrap">
+   <p class="label">SCREENS</p>
+   <h2>画面</h2>
+   <div class="shots">
+    <img src="../img/chiyudou-shot-1.jpg" alt="ゲームの一覧の画面" width="540" height="1174" loading="lazy">
+    <img src="../img/chiyudou-shot-2.jpg" alt="ナンプレの画面" width="540" height="1174" loading="lazy">
+    <img src="../img/chiyudou-shot-3.jpg" alt="トランプの画面" width="540" height="1174" loading="lazy">
+    <img src="../img/chiyudou-shot-4.jpg" alt="麻雀牌を使ったゲームの画面" width="540" height="1174" loading="lazy">
+    <img src="../img/chiyudou-shot-5.jpg" alt="爆弾さがしの画面" width="540" height="1174" loading="lazy">
+    <img src="../img/chiyudou-shot-6.jpg" alt="ラムネの画面" width="540" height="1174" loading="lazy">
+    <img src="../img/chiyudou-shot-7.jpg" alt="リバーシと連珠の画面" width="540" height="1174" loading="lazy">
+    <img src="../img/chiyudou-shot-8.jpg" alt="数字ゲームの画面" width="540" height="1174" loading="lazy">
+    <img src="../img/chiyudou-shot-9.jpg" alt="言葉遊びの画面" width="540" height="1174" loading="lazy">
+   </div>
+   <p class="note">横に動かすと、続きが見られます。</p>
   </div>
  </section>
 
@@ -139,10 +174,11 @@ document.documentElement.classList.add(c);})();
    <h2>入っているゲーム</h2>
    <div class="games">
     <div class="game">
-     <h3>ナンプレ（20種類）<span class="tag pay">定期購入</span></h3>
+     <h3>ナンプレ（24種類）<span class="tag pay">定期購入</span></h3>
      <ul>
-      <li>9×9：標準・X（対角線）・ジグソー・プラス（2枚重ね）・サムライ（5枚重ね）・窓・キラー・不等号・偶数奇数・連続</li>
-      <li>16×16：上の10種類をすべて、大きな盤で</li>
+      <li>9×9 と 16×16 の2つの大きさ。どちらも12種類：標準・X（対角線）・ジグソー・窓・ナイト・偶数奇数・不等号・連続・温度計・矢印・キラー・サンドイッチ</li>
+      <li>MIX：盤を2〜9枚つないで遊びます。2枚重ねの「プラス」と5枚重ねの「サムライ」もこの中に</li>
+      <li>おまかせ：つなぐ形をアプリがその場で組み立てます。盤の形は1億通り以上</li>
       <li>難しさは5段階（入門・初級・中級・上級・達人）</li>
       <li>今日の1問、問題を送る、仲間の記録、新聞問題（手で入れて解く）</li>
      </ul>
@@ -165,6 +201,22 @@ document.documentElement.classList.add(c);})();
      </ul>
     </div>
     <div class="game">
+     <h3>爆弾さがし<span class="tag">無料</span></h3>
+     <ul>
+      <li>盤の大きさは 9×9 から 99×99 まで。爆弾の数も選べます</li>
+      <li>当てずっぽうなしで、必ず解ける問題だけを出します</li>
+     </ul>
+     <p>長押しで旗を立てます。2本の指で、盤を広げたり縮めたりできます。</p>
+    </div>
+    <div class="game">
+     <h3>ラムネ（7種類）<span class="tag">無料</span></h3>
+     <ul>
+      <li>ラムネ消し・色分けラムネ・ビー玉とび・六角ラムネ</li>
+      <li>ラムネ取り・マンカラ・3つならべ</li>
+     </ul>
+     <p>ガラスのビー玉を使った、7つのゲームです。</p>
+    </div>
+    <div class="game">
      <h3>盤のゲーム（アプリと対戦）<span class="tag">無料</span></h3>
      <ul>
       <li>リバーシ：強さ5段階</li>
@@ -172,18 +224,19 @@ document.documentElement.classList.add(c);})();
      </ul>
     </div>
     <div class="game">
-     <h3>数字ゲーム（9種類）<span class="tag">無料</span></h3>
+     <h3>数字ゲーム（8種類）<span class="tag">無料</span></h3>
      <ul>
       <li>メイク10・ヒット＆ブロー・15パズル</li>
       <li>暗算タイムアタック・数字の合体・魔方陣</li>
-      <li>合計パズル・爆弾さがし・虫食い算</li>
+      <li>合計パズル・虫食い算</li>
      </ul>
     </div>
     <div class="game">
-     <h3>言葉のクイズ<span class="tag">無料</span></h3>
+     <h3>言葉遊び（3種類）<span class="tag">無料</span></h3>
      <ul>
-      <li>漢字・四字熟語クイズ</li>
-      <li>ことわざクイズ</li>
+      <li>漢字問題</li>
+      <li>ことわざ問題</li>
+      <li>並べ替え問題：バラバラの文字を並べて、言葉に戻します</li>
      </ul>
      <p>見た目のテーマは6種類。ゲームの一覧は、長押しで並べ替え・隠すができます。</p>
     </div>
@@ -198,7 +251,7 @@ document.documentElement.classList.add(c);})();
    <table class="price">
     <tr><th>はじめの7日間</th><td>すべてのゲームを無料で遊べます。広告も出ません（申し込みは要りません）</td></tr>
     <tr><th>8日目から（無料）</th><td>ナンプレ以外のゲームを、ずっと無料で遊べます。ゲームの画面の下に広告が出ます</td></tr>
-    <tr><th>定期購入（月80円）</th><td>ナンプレ（20種類）も遊べるようになり、広告が出なくなります</td></tr>
+    <tr><th>定期購入（月80円）</th><td>ナンプレ（24種類）も遊べるようになり、広告が出なくなります</td></tr>
    </table>
    <p class="note">定期購入は、期間が終わる24時間前までに解約しない限り、自動で更新されます。解約は、iPhone は「設定」＞ 自分の名前 ＞「サブスクリプション」、Android は Google Play ストアの「お支払いと定期購入」＞「定期購入」からできます。</p>
   </div>

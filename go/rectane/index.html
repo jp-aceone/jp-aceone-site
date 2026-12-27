@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>レクのタネ をストアで開く | ACE ONE技研</title>
+<script>
+// QR コードの行き先。機種を見て、Android は Google Play へ送る。App Store はまだ公開していないので、iPhone・iPad はこのページのまま（公開したら知遊堂と同じ形にする）。
+// パソコンなども、下のロゴを出したままにする。
+(function(){
+  var ua=navigator.userAgent||'';
+  if(/Android/.test(ua)){location.replace('https://play.google.com/store/apps/details?id=jp.aceone.rectane');}
+})();
+</script>
+<style>
+body{font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;margin:0;padding:48px 20px;text-align:center;color:#1e2230;background:#f6f7f9}
+h1{font-size:1.3em}
+.store{display:flex;gap:14px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:20px}
+.store a{line-height:0}
+.store img.gp{margin:-9px}
+</style>
+</head>
+<body>
+<h1>レクのタネ</h1>
+<p>Android 版は公開中です。iPhone・iPad 版（App Store）は、まもなく公開します。</p>
+<div class="store"><a href="https://play.google.com/store/apps/details?id=jp.aceone.rectane"><img src="https://play.google.com/intl/ja/badges/static/images/badges/ja_badge_web_generic.png" alt="Google Play で手に入れよう" height="58" class="gp"></a></div>
+<p><a href="/">ACE ONE技研のホームページへ</a></p>
+</body>
+</html>
